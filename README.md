@@ -87,6 +87,14 @@ Pictory 专为内容营销人员和博主设计,能够将现有文本内容重�
 
 **网站:** https://pictory.ai
 
+## **[videos.social](https://videos.social/?utm_source=rg90906-ai-video-generators&utm_medium=directory&utm_campaign=listing-wave-d)**
+
+把博客、PDF 和提示词转成可编辑的无脸视频，面向内容营销和社交短视频。
+
+videos.social 输入博客、PDF 或提示词，生成可编辑的脚本、分镜和配音，而不是一次锁定的重生成。适合需要把长文转成短视频的创作者和营销团队。免费 1 次渲染即可先验证成片；积分包从 $10 起；1 积分 = 1 次渲染。
+
+**网站:** https://videos.social/?utm_source=rg90906-ai-video-generators&utm_medium=directory&utm_campaign=listing-wave-d
+
 ## **[InVideo](https://invideo.io)**
 
 模板驱动的 AI 视频创作工具,提供 7000 多个可定制模板和文本转视频功能。
